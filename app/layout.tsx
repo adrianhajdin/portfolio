@@ -7,8 +7,8 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Adrian's Portfolio",
-  description: "Modern & Minimal JS Mastery Portfolio",
+  title: "Angel E. Aquino Portfolio",
+  description: "Portfolio de Angel E. Aquino – UX/UI Designer, Frontend & 3D Web Developer",
 };
 
 export default function RootLayout({
@@ -19,7 +19,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/jsm-logo.png" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/logoNew.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logoNew.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/logoNew.png" />
       </head>
       <body className={inter.className}>
         <ThemeProvider

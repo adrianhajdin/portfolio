@@ -1,3 +1,5 @@
+import { url } from "inspector";
+
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
@@ -205,13 +207,16 @@ export const socialMedia = [
   {
     id: 1,
     img: "/git.svg",
+    url: "https://github.com/AngelEmilioAquino"
   },
   {
     id: 2,
-    img: "/twit.svg",
+    img: "./whatsapp.svg",
+    url: "tel:+18094038309",
   },
   {
     id: 3,
     img: "/link.svg",
+    url: "https://www.linkedin.com/in/angel-emilio-aquino/",
   },
 ];
