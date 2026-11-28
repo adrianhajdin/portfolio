@@ -81,7 +81,7 @@ export const FloatingNav = ({
                 key={idx}
                 href={navItem.link}
                 className={cn(
-                  "relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700"
+                  "relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700 hidden md:block"
                 )}
                 download
               >

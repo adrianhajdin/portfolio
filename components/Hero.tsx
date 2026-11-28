@@ -78,6 +78,13 @@ const Hero = () => {
             </a>
 
             <MagicButton
+              title="Download CV"
+              icon={<FaUserSecret />}
+              position="right"
+              otherClasses="!mt-0"
+            />
+
+            <MagicButton
               title="Meet the hacker"
               icon={<FaUserSecret />}
               position="right"
