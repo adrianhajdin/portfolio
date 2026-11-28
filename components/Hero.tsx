@@ -84,6 +84,15 @@ const Hero = () => {
               handleClick={() => setOpen(true)}
               otherClasses="!mt-0"
             />
+
+            <a href="/Tlhalefang_Ntshilane_CV.pdf" download className="w-full md:w-auto">
+              <MagicButton
+                title="Download CV"
+                icon={<FaLocationArrow />}
+                position="right"
+                otherClasses="!mt-0"
+              />
+            </a>
           </div>
 
 

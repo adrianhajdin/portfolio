@@ -26,7 +26,7 @@ const RecentProjects = () => {
                   className="relative w-full h-full overflow-hidden lg:rounded-3xl"
                   style={{ backgroundColor: "#13162D" }}
                 >
-                  <img src="/bg.png" alt="bgimg" />
+                  <img src="/black-white-cv.jpg" alt="I document every finding clearly and report it honestly please" />
                 </div>
                 <img
                   src={item.img}
