@@ -1,4 +1,5 @@
 "use client";
+
 import React, { useState } from "react";
 import {
   motion,
@@ -7,6 +8,7 @@ import {
   useMotionValueEvent,
 } from "framer-motion";
 import Link from "next/link";
+import MagicButton from "../MagicButton";
 import { cn } from "@/lib/utils";
 
 export const FloatingNav = ({
@@ -71,20 +73,37 @@ export const FloatingNav = ({
           border: "1px solid rgba(255, 255, 255, 0.125)",
         }}
       >
-        {navItems.map((navItem: any, idx: number) => (
-          <Link
-            key={`link=${idx}`}
-            href={navItem.link}
-            className={cn(
-              "relative dark:text-neutral-50 items-center  flex space-x-1 text-neutral-600 dark:hover:text-neutral-300 hover:text-neutral-500"
-            )}
-          >
-            <span className="block sm:hidden">{navItem.icon}</span>
-            {/* add !cursor-pointer */}
-            {/* remove hidden sm:block for the mobile responsive */}
-            <span className=" text-sm !cursor-pointer">{navItem.name}</span>
-          </Link>
-        ))}
+        {navItems.map((navItem: any, idx: number) => {
+          // If navItem has btn: true, render a download link instead of a nav item
+          if (navItem.btn) {
+            return (
+              <a
+                key={idx}
+                href={navItem.link}
+                className={cn(
+                  "relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700 hidden md:block"
+                )}
+                download
+              >
+                Download CV
+              </a>
+            );
+          }
+          return (
+            <Link
+              key={`link=${idx}`}
+              href={navItem.link}
+              className={cn(
+                "relative dark:text-neutral-50 items-center  flex space-x-1 text-neutral-600 dark:hover:text-neutral-300 hover:text-neutral-500"
+              )}
+            >
+              <span className="block sm:hidden">{navItem.icon}</span>
+              {/* add !cursor-pointer */}
+              {/* remove hidden sm:block for the mobile responsive */}
+              <span className=" text-sm !cursor-pointer">{navItem.name}</span>
+            </Link>
+          );
+        })}
         {/* remove this login btn */}
         {/* <button className="border text-sm font-medium relative border-neutral-200 dark:border-white/[0.2] text-black dark:text-white px-4 py-2 rounded-full">
           <span>Login</span>
