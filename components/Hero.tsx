@@ -79,7 +79,7 @@ const Hero = () => {
 
             <a
               href="/Tlhalefang_Ntshilane_CV.pdf"
-              className="relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700 md:hidden"
+              className="relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-slate-950 px-7 backdrop-blur-3xl font-medium text-white hover:bg-emerald-700 md:hidden"
               download
             >
               Download CV
