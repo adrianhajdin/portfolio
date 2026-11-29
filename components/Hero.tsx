@@ -77,13 +77,25 @@ const Hero = () => {
               />
             </a>
 
-            <a
-              href="/Tlhalefang_Ntshilane_CV.pdf"
+            <button
               className="relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-slate-950 px-7 backdrop-blur-3xl font-medium text-white hover:bg-emerald-700 md:hidden"
-              download
-            >
-              Download CV
-            </a>
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                  className="shrink-0"
+                >
+                  <path d="M0 0h24v24H0z" fill="none" />
+                  <g fill="none">
+                    <path fill="currentColor" d="M3.8 13.02V9.5c0-3.46 0-5.19 1.01-6.32l.32-.32c1.12-1.02 2.85-1.04 6.31-1.07c.88-.01 1.32-.02 1.6.24l.09.08c.26.28.26.72.26 1.6v.84c0 1.89 0 2.83.58 3.41c.59.59 1.53.59 3.42.59h.75c.94 0 1.41 0 1.7.3c.3.29.3.76.3 1.7v2.48z" opacity=".2" />
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.8 12.71V9.1c0-3.13 0-4.69.83-5.77a4 4 0 0 1 .75-.74c1.07-.82 2.63-.82 5.76-.82c1.35 0 2.03 0 2.66.2l.48.2c.6.3 1.07.78 2.04 1.74l.84.84l.56.55c1.2 1.16 1.79 1.74 2.1 2.49c.32.74.32 1.57.32 3.24v1.7" />
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13.19 2.27V4.7c0 1.9 0 2.84.58 3.42c.59.59 1.53.59 3.42.59h2.44m-6.39 6.98l1.97 5.58c.24.67.36 1 .57 1s.33-.33.56-1l1.98-5.58m-7.88.36a3.3 3.3 0 1 0 0 5.9" />
+                  </g>
+                </svg]
+                Download CV
+              </button>
 
             <MagicButton
               title="Meet the hacker"
