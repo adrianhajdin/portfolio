@@ -77,6 +77,14 @@ const Hero = () => {
               />
             </a>
 
+            <a
+              href="/Tlhalefang_Ntshilane_CV.pdf"
+              className="relative inline-flex items-center gap-2 rounded-lg p-2 text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700 md:hidden"
+              download
+            >
+              Download CV
+            </a>
+
             <MagicButton
               title="Meet the hacker"
               icon={<FaUserSecret />}
