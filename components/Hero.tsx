@@ -78,13 +78,6 @@ const Hero = () => {
             </a>
 
             <MagicButton
-              title="Download CV"
-              icon={<FaUserSecret />}
-              position="right"
-              otherClasses="!mt-0"
-            />
-
-            <MagicButton
               title="Meet the hacker"
               icon={<FaUserSecret />}
               position="right"
@@ -117,6 +110,14 @@ const Hero = () => {
             >
               ✕
             </button>
+
+            <a
+              href="/Tlhalefang_Ntshilane_CV.pdf"
+              className="w-full md:w-auto mt-4 md:mt-0 text-center text-sm font-medium text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg p-2 download"
+              download
+            >
+              Download CV
+            </a>
 
             <div className="flex flex-col items-center gap-6 md:flex-row md:items-start md:gap-8">
               <img
